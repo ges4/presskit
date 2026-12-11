@@ -2,7 +2,7 @@
 
 The animated title banners of the bucket's READMEs, with the scripts that render them. Each script is self-describing; see the docstring at its top.
 
-These are copies of the bucket's [`misc/title/`](https://github.com/Gesugao-san/scoop-bucket/tree/main/misc/title) as of commit `58f8140` (3 December 2026); the bucket's README still loads its own copy.
+These are copies of the bucket's [`misc/title/`](https://github.com/ges4/bucket/tree/main/misc/title) as of commit `58f8140` (3 December 2026); the bucket's README still loads its own copy.
 
 The files avoid the word *banner* in their names on purpose: ad blockers hide images whose URL contains `/banner.gif` and the like (RU AdList does, even on GitHub), so the title would vanish for many readers.
 

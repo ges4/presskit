@@ -1,13 +1,13 @@
 <h1 align="center"><img src="title/title.gif" alt="presskit"></h1>
 
-Press kit of [gesu](https://github.com/Gesugao-san/scoop-bucket), a personal [Scoop](https://scoop.sh) bucket: title animations, "Get it on" buttons, package manager icons and the scripts that make them. Take anything you need to write about the bucket or to link to it.
+Press kit of [gesu](https://github.com/ges4/bucket), a personal [Scoop](https://scoop.sh) bucket: title animations, "Get it on" buttons, package manager icons and the scripts that make them. Take anything you need to write about the bucket or to link to it.
 
 ## Buttons
 
 | Dark | Light |
 |---|---|
-| [![Manage with UniGetUI](badges/manage-with-unigetui.svg)](https://github.com/Gesugao-san/scoop-bucket#usage) | [![Manage with UniGetUI](badges/manage-with-unigetui-light.svg)](https://github.com/Gesugao-san/scoop-bucket#usage) |
-| [![Install with Scoop](badges/install-with-scoop.svg)](https://github.com/Gesugao-san/scoop-bucket#usage) | [![Install with Scoop](badges/install-with-scoop-light.svg)](https://github.com/Gesugao-san/scoop-bucket#usage) |
+| [![Manage with UniGetUI](badges/manage-with-unigetui.svg)](https://github.com/ges4/bucket#usage) | [![Manage with UniGetUI](badges/manage-with-unigetui-light.svg)](https://github.com/ges4/bucket#usage) |
+| [![Install with Scoop](badges/install-with-scoop.svg)](https://github.com/ges4/bucket#usage) | [![Install with Scoop](badges/install-with-scoop-light.svg)](https://github.com/ges4/bucket#usage) |
 | ![Install with WinGet](badges/install-with-winget.svg) | ![Install with WinGet](badges/install-with-winget-light.svg) |
 | ![Install with Chocolatey](badges/install-with-chocolatey.svg) | ![Install with Chocolatey](badges/install-with-chocolatey-light.svg) |
 | ![Add to Obtainium](badges/add-to-obtainium.svg) | ![Add to Obtainium](badges/add-to-obtainium-light.svg) |
@@ -26,8 +26,8 @@ Badges that stores and code hosts publish themselves (Google Play, App Store, Mi
 Every button comes as SVG and as a PNG at twice the size. In a README, set the height to keep them small; 56 px sits well next to text:
 
 ```markdown
-[<img src="https://raw.githubusercontent.com/Gesugao-san/presskit/main/badges/manage-with-unigetui.svg" alt="Manage with UniGetUI" height="56">](https://github.com/Gesugao-san/scoop-bucket#usage)
-[<img src="https://raw.githubusercontent.com/Gesugao-san/presskit/main/badges/install-with-scoop.svg" alt="Install with Scoop" height="56">](https://github.com/Gesugao-san/scoop-bucket#usage)
+[<img src="https://raw.githubusercontent.com/ges4/presskit/main/badges/manage-with-unigetui.svg" alt="Manage with UniGetUI" height="56">](https://github.com/ges4/bucket#usage)
+[<img src="https://raw.githubusercontent.com/ges4/presskit/main/badges/install-with-scoop.svg" alt="Install with Scoop" height="56">](https://github.com/ges4/bucket#usage)
 ```
 
 Details, sources and how to rebuild them: [`badges/`](badges/README.md).
@@ -47,7 +47,7 @@ The icons the buttons use, as SVG and as PNG at 64 to 512 px. UniGetUI, Scoop, O
 | [`title/title.gif`](title/title.gif) | Black capsules tumbling down behind the title; the bucket's main README shows it |
 | [`title/title-plombir.gif`](title/title-plombir.gif) | The same capsules with Soviet plombir in waffle cups among them |
 
-Scripts and how to rebuild them: [`title/`](title/README.md). For now these are copies; the originals still live in the bucket's [`misc/title/`](https://github.com/Gesugao-san/scoop-bucket/tree/main/misc/title).
+Scripts and how to rebuild them: [`title/`](title/README.md). For now these are copies; the originals still live in the bucket's [`misc/title/`](https://github.com/ges4/bucket/tree/main/misc/title).
 
 ## License
 

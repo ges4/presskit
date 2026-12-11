@@ -18,7 +18,7 @@ Done: Google Play, App Store, Microsoft Store, Amazon Appstore, Snap Store, F-Dr
 
 ## Clickable UniGetUI links (idea)
 
-GitHub drops links with schemes other than http(s), so the bucket's `unigetui://package?manager=scoop&source=gesu&id=<Package>` links are shown as text to copy. A small GitHub Pages site can make them clickable: one static page per package, such as `https://gesugao-san.github.io/scoop-bucket/open/NBT-Studio/`, which sends the browser on to the `unigetui://` link and, if nothing opens, says what to install and how to add the bucket, with the link to copy.
+GitHub drops links with schemes other than http(s), so the bucket's `unigetui://package?manager=scoop&source=gesu&id=<Package>` links are shown as text to copy. A small GitHub Pages site can make them clickable: one static page per package, such as `https://ges4.github.io/scoop-bucket/open/NBT-Studio/`, which sends the browser on to the `unigetui://` link and, if nothing opens, says what to install and how to add the bucket, with the link to copy.
 
 Done before like this:
 - [couleurm/ddl](https://github.com/couleurm/ddl) ([site](http://couleurm.github.io/ddl)): a script generates one page per Scoop package; the page fetches the manifest's current download link, redirects to it, waits 1000 ms, then goes back or closes the tab. Its author shared it in [ScoopInstaller/scoopinstaller.github.io#74](https://github.com/ScoopInstaller/scoopinstaller.github.io/discussions/74), where a maintainer found a redirect page that never completed; the fixed wait was the weak spot.
