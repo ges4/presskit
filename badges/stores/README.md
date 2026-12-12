@@ -21,6 +21,8 @@ Badges of app stores and code hosts that publish their own, downloaded on 3 Dece
 | <img src="obtainium.png" alt="Get it on Obtainium" height="56"> | [`obtainium.png`](obtainium.png) | [`assets/graphics/badge_obtainium.png`](https://github.com/ImranR98/Obtainium/blob/c570dcc/assets/graphics/badge_obtainium.png) of ImranR98/Obtainium |
 | <img src="codeberg-blue-on-white.svg" alt="Get it on Codeberg" height="48"> | [`codeberg-blue-on-white.svg`](codeberg-blue-on-white.svg) | [`get-it-on-blue-on-white.svg`](https://codeberg.org/Codeberg/GetItOnCodeberg/src/commit/1cb9d4e/get-it-on-blue-on-white.svg) of Codeberg/GetItOnCodeberg |
 | <img src="codeberg-white-on-black.svg" alt="Get it on Codeberg" height="48"> | [`codeberg-white-on-black.svg`](codeberg-white-on-black.svg) | [`get-it-on-white-on-black.svg`](https://codeberg.org/Codeberg/GetItOnCodeberg/src/commit/1cb9d4e/get-it-on-white-on-black.svg), same |
+| <img src="itch-io-black.svg" alt="Available on itch.io" height="48"> | [`itch-io-black.svg`](itch-io-black.svg) | [`badge.svg`](https://static.itch.io/images/badge.svg) from the [itch.io press kit](https://itch.io/press-kit), downloaded on 13 December 2026 |
+| <img src="itch-io-color.svg" alt="Available on itch.io" height="48"> | [`itch-io-color.svg`](itch-io-color.svg) | [`badge-color.svg`](https://static.itch.io/images/badge-color.svg), same |
 | <img src="github.svg" alt="Get it on GitHub" height="56"> | [`github.svg`](github.svg), [`github.png`](github.png) | [Kunzisoft/Github-badge](https://github.com/Kunzisoft/Github-badge/tree/ac55e31), a community badge in the style of F-Droid's; GitHub has no official one |
 
 For ObtainX, GitLab and GitGud, which publish no badge, there are buttons in our style in [`badges/`](../README.md).
@@ -37,6 +39,7 @@ These are not redrawn in the style of the buttons in [`badges/`](../README.md) o
 - Accrescent: published by Accrescent for linking to an app there; no separate license given.
 - Flathub: [CC0](https://flathub.org/badges), like this repository.
 - Obtainium: part of Obtainium, GPL-3.0.
+- itch.io: [press kit](https://itch.io/press-kit); keep the aspect ratio, add no effects, and pick the variant with the best contrast. No license given; the files are served for use in this way, with a request not to hotlink them.
 - Codeberg: MIT, from Codeberg's own repository.
 - GitHub: the community badge is CC BY-SA 3.0, like the F-Droid design it follows; the GitHub mark stays GitHub's.
 
